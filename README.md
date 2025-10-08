@@ -14,7 +14,7 @@
 ### About Me
 - 🎓 **BSc (Hons) Computer Science** – University of Bedfordshire  
 - 💻 Passionate about **Data Science, Python, and ReactJS**  
-- 🌱 Currently learning **Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn, SQL, REST APIs, React**  
+- 🌱 Currently learning **NumPy, Matplotlib, Seaborn, Scikit-Learn, SQL, REST APIs, React**  
 - 🌟 Always chasing dreams and exploring opportunities to grow as a nice person  
 - 💬 Ask me about **Python, Java, C#, HTML, CSS, PHP**  
 - 📫 Connect with me on [LinkedIn](https://linkedin.com/in/janavi-sooriarachchi-4b908428b)
