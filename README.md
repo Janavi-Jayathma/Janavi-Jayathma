@@ -1,6 +1,6 @@
 ![Header](https://img.freepik.com/free-vector/hand-painted-watercolor-pastel-sky-background_52683-59908.jpg?w=1380&t=st=1702293637~exp=1702294237~hmac=fce31f539a30f2da8e5a4dc355528bfc5c8bf63bcc1a7d049368bcc09344c68f)
 
-<h1 align="center">Hi 👋, I'm Janavi Jayathma Sooriarachchi</h1>
+<h1 align="center">Hi 👋, I'm Janavi Sooriarachchi</h1>
 <h3 align="center">Computer Science Graduate 🎓 | Aspiring Data Scientist </h3>
 
 <p align="center">
@@ -55,5 +55,3 @@
 📊 I enjoy **exploring data, building predictive models, and creating interactive visualizations** while chasing my dreams in the field of Data Science.
 
 
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=janavi-jayathma&" alt="janavi-jayathma" /></p>
