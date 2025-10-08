@@ -45,8 +45,8 @@
 
 ### GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=janavi-jayathma&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=janavi-jayathma&layout=compact&theme=radical" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=janavi-jayathma&show_icons=true&locale=en&layout=compact" alt="janavi-jayathma" />
+  &nbsp;<img src="https://github-readme-stats.vercel.app/api?username=janavi-jayathma&show_icons=true&locale=en" alt="janavi-jayathma" />
 </p>
 
 ---
@@ -55,8 +55,5 @@
 📊 I enjoy **exploring data, building predictive models, and creating interactive visualizations** while chasing my dreams in the field of Data Science.
 
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=janavi-jayathma&show_icons=true&locale=en&layout=compact" alt="janavi-jayathma" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=janavi-jayathma&show_icons=true&locale=en" alt="janavi-jayathma" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=janavi-jayathma&" alt="janavi-jayathma" /></p>
