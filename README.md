@@ -42,7 +42,7 @@
 ### GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=janavi-jayathma&show_icons=true&locale=en&layout=compact" alt="janavi-jayathma" />
-  &nbsp;<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=janavi-jayathma&show_icons=true&locale=en" />
+  &nbsp;<img src="https://github-readme-stats.vercel.app/api?username=janavi-jayathma&show_icons=true&theme=default" />
   
 </p>
 
