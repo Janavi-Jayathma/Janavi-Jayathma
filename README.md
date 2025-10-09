@@ -1,11 +1,7 @@
 ![Header](https://img.freepik.com/free-vector/hand-painted-watercolor-pastel-sky-background_52683-59908.jpg?w=1380&t=st=1702293637~exp=1702294237~hmac=fce31f539a30f2da8e5a4dc355528bfc5c8bf63bcc1a7d049368bcc09344c68f)
 
 <h1 align="center">Hi 👋, I'm Janavi Sooriarachchi</h1>
-<h3 align="center">Computer Science Graduate 🎓 | Aspiring Data Scientist </h3>
-
-<p align="center">
-  <img src="https://camo.githubusercontent.com/0f2df9c6430300192232520a10bc3f09066cee3c6f1205da8490ac2b1d69d9e5/68747470733a2f2f6d69722d73332d63646e2d63662e626568616e63652e6e65742f70726f6a6563745f6d6f64756c65732f646973702f3630313031343131363737303437352e363036386265666634363430612e676966" width="300" align="right" />
-</p>
+<h3 align="center">Computer Science Undergraduate 🎓 | Aspiring Data Scientist </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=janavi-jayathma&label=Profile%20views&color=0e75b6&style=flat" alt="janavi-jayathma" /> </p>
 
