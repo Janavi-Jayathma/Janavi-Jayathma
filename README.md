@@ -64,9 +64,10 @@
 **Data Science & Machine Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=numpy,sklearn" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" height="48" title="Pandas"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="48" height="48" title="Matplotlib"/>
+  <img src="https://skillicons.dev/icons?i=numpy,sklearn" alt="NumPy and Scikit-learn"/>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/powerbi.svg" width="48" height="48" alt="Power BI"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib"/>
 </p>
 
 **Web Development & Databases**
